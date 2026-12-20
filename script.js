@@ -1033,7 +1033,6 @@ function setDarkMode(on) {
 
 function translateDOM(root = document) {
     root.querySelectorAll('[data-i18n], [data-i18n-placeholder], [data-i18n-title], [data-i18n-aria-label]').forEach(element => {
-        console.log(element)
         const mappings = {
             textContent: element.dataset.i18n,
             placeholder: element.dataset.i18nPlaceholder,

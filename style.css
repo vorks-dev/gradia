@@ -175,9 +175,9 @@ input, select {
     border-radius: 10px;
     border: none;
     margin: 10px 0;
-    padding: 5px 10px;
-    height: calc(1.2rem + 10px);
-    font-size: 1rem;
+    padding: 10px 15px;
+    font-size: 0.85rem;
+    font-family: var(--main-font-family);
     margin-top: 15px;
     background: #fff;
     color: #000;
@@ -238,7 +238,13 @@ input, select {
 
 select {
     width: 80vw;
-    height: calc(1.2rem + 10px);
+    padding-right: 36px;
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBvbHlsaW5lIHBvaW50cz0iNiA5IDEyIDE1IDE4IDkiPjwvcG9seWxpbmU+PC9zdmc+");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
 }
 
 input[type=button] {
@@ -524,6 +530,7 @@ input[type=file] {
 label {
     width: 100%;
     font-size: 0.85rem;
+    font-family: var(--main-font-family);
     margin: -7.5px 0 10px 0;
 }
 
@@ -586,15 +593,15 @@ label {
 
 .labelBox label {
     text-align: center;
+    font-size: 0.85rem;
     display: flex;
     justify-content: center;
     align-items: center;
     width: 100%;
-    padding: 5px 15px;
+    padding: 10px 15px;
     background: #fff;
     color: #000;
     border-radius: 10px;
-    height: 100%;
     overflow-wrap: anywhere;
 }
 
