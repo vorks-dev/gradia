@@ -34,8 +34,6 @@ const iconPaths = {
     "plus-icon": "M 22.285715,10.285714 H 13.714286 V 1.7142857 C 13.714286,0.76799995 12.946286,-4.9999999e-8 12,-4.9999999e-8 11.053714,-4.9999999e-8 10.285714,0.76799995 10.285714,1.7142857 V 10.285714 H 1.7142859 C 0.76800025,10.285714 2.5e-7,11.053714 2.5e-7,12 c 0,0.946285 0.768,1.714285 1.71428565,1.714285 h 8.5714281 v 8.571429 C 10.285714,23.232 11.053714,24 12,24 c 0.946286,0 1.714286,-0.768 1.714286,-1.714286 v -8.571429 h 8.571429 C 23.232,13.714285 24,12.946285 24,12 24,11.053714 23.232,10.285714 22.285715,10.285714 Z",
     "tick-icon": "m 24,5.1428548 c 0,0.43864 -0.16741,0.8775 -0.50223,1.21179 L 9.78348,20.068925 c -0.33348,0.33643 -0.7727701,0.5025 -1.2120501,0.5025 -0.43929,0 -0.8775,-0.16741 -1.21179,-0.50223 L 0.50249995,13.212055 C 0.16767996,12.878575 -4.4999999e-8,12.439285 -4.4999999e-8,11.999995 c 0,-0.97928 0.800889994999999,-1.71428 1.714289944999999,-1.71428 0.43864,0 0.8775,0.16741 1.21178,0.50223 l 5.64536,5.64777 L 21.075,3.9321448 c 0.33214,-0.3359 0.77143,-0.50357 1.21072,-0.50357 0.91607,0 1.71428,0.73392 1.71428,1.71428 z",
     "settings-icon": `<path d="m 12.294843,9.0145326 a 3,3 0 1 0 2.690625,2.6906254 3.0060937,3.0060937 0 0 0 -2.690625,-2.6906254 z m 7.223438,2.9854684 a 7.2346875,7.2346875 0 0 1 -0.07172,0.974532 l 2.119219,1.662187 a 0.50671875,0.50671875 0 0 1 0.114844,0.644531 l -2.004844,3.46875 a 0.50671875,0.50671875 0 0 1 -0.615938,0.215156 l -2.104687,-0.8475 a 0.75515625,0.75515625 0 0 0 -0.711094,0.08203 7.71,7.71 0 0 1 -1.009687,0.587812 0.7471875,0.7471875 0 0 0 -0.413438,0.569063 l -0.315469,2.244843 a 0.519375,0.519375 0 0 1 -0.500625,0.429844 H 9.9951566 A 0.52078125,0.52078125 0 0 1 9.4940628,21.61547 l -0.315,-2.241563 A 0.75328125,0.75328125 0 0 0 8.7571878,18.801095 7.2796875,7.2796875 0 0 1 7.7512503,18.211876 0.75,0.75 0 0 0 7.042969,18.13172 L 4.9387503,18.978751 A 0.50671875,0.50671875 0 0 1 4.3228128,18.764064 L 2.317969,15.295314 a 0.50625,0.50625 0 0 1 0.1148438,-0.644532 l 1.7910937,-1.406249 a 0.75234375,0.75234375 0 0 0 0.28125,-0.66 c -0.016875,-0.195469 -0.027188,-0.390469 -0.027188,-0.585938 0,-0.195469 0.00984,-0.387656 0.027188,-0.578906 A 0.75,0.75 0 0 0 4.2206253,10.766251 L 2.430469,9.3600013 A 0.50671875,0.50671875 0 0 1 2.3193753,8.7187513 L 4.324219,5.2500013 A 0.50671875,0.50671875 0 0 1 4.9401565,5.034845 l 2.1046875,0.8475 A 0.75515625,0.75515625 0 0 0 7.7559378,5.8003138 7.71,7.71 0 0 1 8.7656253,5.2125013 0.7471875,0.7471875 0 0 0 9.1790628,4.6434388 L 9.4945315,2.398595 A 0.519375,0.519375 0 0 1 9.9951566,1.9687513 h 4.0096864 a 0.52078125,0.52078125 0 0 1 0.501094,0.4157812 l 0.315,2.2415625 a 0.75328125,0.75328125 0 0 0 0.421875,0.5728126 7.2796875,7.2796875 0 0 1 1.005938,0.5892187 0.75,0.75 0 0 0 0.708281,0.080156 L 19.06125,5.0212511 a 0.50671875,0.50671875 0 0 1 0.615937,0.2146875 l 2.004844,3.46875 A 0.50625,0.50625 0 0 1 21.567187,9.3492198 L 19.776093,10.75547 a 0.75234375,0.75234375 0 0 0 -0.283593,0.66 c 0.01547,0.194063 0.02578,0.389063 0.02578,0.584531 z" style="fill:none;stroke:#fff;stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round" id="path4-5" />`,
-    "options-icon-custom": "M 12,0 A 12,11.999975 0 0 0 0,11.999975 12,11.999975 0 0 0 12,23.99995 12,11.999975 0 0 0 24,11.999975 12,11.999975 0 0 0 12,0 Z m 0,1.7499964 A 10.25,10.249979 0 0 1 22.25,11.999975 10.25,10.249979 0 0 1 12,22.249954 10.25,10.249979 0 0 1 1.75,11.999975 10.25,10.249979 0 0 1 12,1.7499964 Z M 5.6060547,10.400076 a 1.6000001,1.5999968 0 0 0 -1.6,1.599997 1.6000001,1.5999968 0 0 0 1.6,1.599997 1.6000001,1.5999968 0 0 0 1.5999999,-1.599997 1.6000001,1.5999968 0 0 0 -1.5999999,-1.599997 z m 6.3940433,0 a 1.6000001,1.5999968 0 0 0 -1.600001,1.599997 1.6000001,1.5999968 0 0 0 1.600001,1.599997 1.6000001,1.5999968 0 0 0 1.6,-1.599997 1.6000001,1.5999968 0 0 0 -1.6,-1.599997 z m 6.394141,0 a 1.6000001,1.5999968 0 0 0 -1.600001,1.599997 1.6000001,1.5999968 0 0 0 1.600001,1.599997 1.6000001,1.5999968 0 0 0 1.599998,-1.599997 1.6000001,1.5999968 0 0 0 -1.599998,-1.599997 z",
-    "options-icon": "m 20.831566,2.5968607 0.571568,0.571569 c 0.444034,0.4440299 0.444034,1.1620334 0,1.6013395 l -1.3746,1.3793224 -2.177631,-2.1776313 1.374601,-1.3746006 c 0.444028,-0.44403 1.162033,-0.44403 1.601339,0 z M 9.9103459,11.916745 16.249566,5.5727994 18.427197,7.7504307 12.083253,14.089653 c -0.13698,0.13698 -0.307041,0.236184 -0.491267,0.288145 l -2.7633706,0.78886 0.7888598,-2.763372 C 9.6694292,12.219067 9.7686443,12.049009 9.9056226,11.91202 Z M 17.624166,0.99552227 8.3042841,10.310683 c -0.4109625,0.410962 -0.7085577,0.916401 -0.864438,1.469074 l -1.3509808,4.723712 c -0.1133609,0.396791 -0.00472,0.821926 0.2881474,1.114797 0.2928692,0.292869 0.7180034,0.401515 1.1147963,0.288148 l 4.723711,-1.350982 c 0.557397,-0.1606 1.062836,-0.458199 1.469074,-0.86444 l 9.319882,-9.3151615 c 1.327365,-1.3273638 1.327365,-3.4813758 0,-4.8087391 L 22.432913,0.99552227 c -1.327363,-1.3273631 -3.481375,-1.3273631 -4.808747,0 z M 4.1568657,2.83777 C 1.8611421,2.83777 0,4.6989127 0,6.9946367 V 19.843134 C 0,22.138859 1.8611421,24 4.1568657,24 H 17.00536 c 2.295723,0 4.156866,-1.861141 4.156866,-4.156866 v -5.290558 c 0,-0.628253 -0.505437,-1.13369 -1.13369,-1.13369 -0.628254,0 -1.13369,0.505437 -1.13369,1.13369 v 5.290558 c 0,1.04394 -0.845545,1.889485 -1.889484,1.889485 H 4.1568657 c -1.0439399,0 -1.8894844,-0.845543 -1.8894844,-1.889485 V 6.9946367 c 0,-1.0439401 0.8455445,-1.8894848 1.8894844,-1.8894848 h 5.2905564 c 0.6282539,0 1.1336899,-0.5054365 1.1336899,-1.1336901 0,-0.6282537 -0.505436,-1.1336901 -1.1336899,-1.1336901 zM441 58.9L453.1 71c9.4 9.4 9.4 24.6 0 33.9L424 134.1 377.9 88 407 58.9c9.4-9.4 24.6-9.4 33.9 0zM209.8 256.2L344 121.9 390.1 168 255.8 302.2c-2.9 2.9-6.5 5-10.4 6.1l-58.5 16.7 16.7-58.5c1.1-3.9 3.2-7.5 6.1-10.4zM373.1 25L175.8 222.2c-8.7 8.7-15 19.4-18.3 31.1l-28.6 100c-2.4 8.4-.1 17.4 6.1 23.6s15.2 8.5 23.6 6.1l100-28.6c11.8-3.4 22.5-9.7 31.1-18.3L487 138.9c28.1-28.1 28.1-73.7 0-101.8L474.9 25C446.8-3.1 401.2-3.1 373.1 25zM88 64C39.4 64 0 103.4 0 152L0 424c0 48.6 39.4 88 88 88l272 0c48.6 0 88-39.4 88-88l0-112c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 112c0 22.1-17.9 40-40 40L88 464c-22.1 0-40-17.9-40-40l0-272c0-22.1 17.9-40 40-40l112 0c13.3 0 24-10.7 24-24s-10.7-24-24-24L88 64z",
     "edit-icon": `<path clip-rule="evenodd" d="m 23.455093,7.9496114 c 0.725815,-0.716566 0.726646,-1.8796607 0.0019,-2.5972235 L 18.594542,0.53820282 c -0.724061,-0.7168962 -1.898399,-0.717703 -2.623476,-0.0018 L 2.355818,13.979258 C 1.991572,14.338889 1.7352151,14.79138 1.6152429,15.286427 l -1.56238989,6.447504 c -0.3322328,1.371045 0.95675949,2.585537 2.32467569,2.190367 l 6.2414182,-1.803137 c 0.4478769,-0.129415 0.8556918,-0.368123 1.1859686,-0.694245 z m -5.488151,2.8250016 -9.4728875,9.352795 c -0.1100306,0.108739 -0.246,0.188308 -0.395298,0.231416 L 2.9268792,21.853008 C 2.4502856,21.990638 2.002732,21.562146 2.1195657,21.080023 l 1.3002086,-5.365566 c 0.039997,-0.164954 0.1254461,-0.315785 0.2468583,-0.435692 L 13.103068,5.9618307 Z M 19.280388,9.4777834 14.416606,4.6649729 16.632451,2.4771341 c 0.359907,-0.3553014 0.938676,-0.3549045 1.29803,9.086e-4 l 3.550429,3.5151858 c 0.365169,0.361569 0.364707,0.9517656 -9.43e-4,1.3128177 z" fill-rule="evenodd"/>`,
     "delete-icon": "M 9.4921875,2.41875 8.6015625,3.75 H 15.398438 L 14.507813,2.41875 C 14.4375,2.315625 14.320313,2.25 14.19375,2.25 H 9.8015625 C 9.675,2.25 9.5578125,2.3109375 9.4875,2.41875 Z M 16.382813,1.171875 18.103125,3.75 H 18.75 21 21.375 C 21.998438,3.75 22.5,4.2515625 22.5,4.875 22.5,5.4984375 21.998438,6 21.375,6 H 21 V 20.25 C 21,22.321875 19.321875,24 17.25,24 H 6.75 C 4.678125,24 3,22.321875 3,20.25 V 6 H 2.625 C 2.0015625,6 1.5,5.4984375 1.5,4.875 1.5,4.2515625 2.0015625,3.75 2.625,3.75 H 3 5.25 5.896875 L 7.6171875,1.1671875 C 8.1046875,0.440625 8.925,0 9.8015625,0 H 14.19375 c 0.876563,0 1.696875,0.440625 2.184375,1.1671875 z M 5.25,6 v 14.25 c 0,0.829687 0.6703125,1.5 1.5,1.5 h 10.5 c 0.829687,0 1.5,-0.670313 1.5,-1.5 V 6 Z M 9,9 v 9.75 C 9,19.1625 8.6625,19.5 8.25,19.5 7.8375,19.5 7.5,19.1625 7.5,18.75 V 9 C 7.5,8.5875 7.8375,8.25 8.25,8.25 8.6625,8.25 9,8.5875 9,9 Z m 3.75,0 v 9.75 c 0,0.4125 -0.3375,0.75 -0.75,0.75 -0.4125,0 -0.75,-0.3375 -0.75,-0.75 V 9 c 0,-0.4125 0.3375,-0.75 0.75,-0.75 0.4125,0 0.75,0.3375 0.75,0.75 z m 3.75,0 v 9.75 c 0,0.4125 -0.3375,0.75 -0.75,0.75 C 15.3375,19.5 15,19.1625 15,18.75 V 9 c 0,-0.4125 0.3375,-0.75 0.75,-0.75 0.4125,0 0.75,0.3375 0.75,0.75 z",
     "close-icon": `<path d="m 21.4125,5.4125 c 0.78125,-0.78125 0.78125,-2.05 0,-2.83125 C 20.63125,1.8 19.3625,1.8 18.58125,2.58125 L 12,9.16875 5.4125,2.5875 C 4.63125,1.80625 3.3625,1.80625 2.58125,2.5875 1.8,3.36875 1.8,4.6375 2.58125,5.41875 L 9.16875,12 2.5875,18.5875 c -0.78125,0.78125 -0.78125,2.05 0,2.83125 0.78125,0.78125 2.05,0.78125 2.83125,0 L 12,14.83125 18.5875,21.4125 c 0.78125,0.78125 2.05,0.78125 2.83125,0 0.78125,-0.78125 0.78125,-2.05 0,-2.83125 L 14.83125,12 Z" style="stroke-width:0.0625" />`,
@@ -115,7 +113,7 @@ function addSemester(name) {
     settings.activeSemester = activeSemester;
     DataManager.storage.set('settings', settings);
     document.getElementById('semesterLink').textContent = '< ' + cleared;
-    loadsemester();
+    loadSemesters();
     return true;
 }
 
@@ -237,7 +235,7 @@ function sortButton(scope, mode, order) {
 
             subjects.sorted = {mode, order};;
 
-            loadsemester();
+            loadSemesters();
             break;
         case 'main':
             path = subjects.semesters.find(element => element.name === activeSemester).grades;
@@ -309,218 +307,259 @@ function sortPromise(dialog) {
     });
 }
 
+function createCell(content, tag = 'td', className = '') {
+    const cell = document.createElement(tag);
+    if(className) cell.className = className;
 
-function loadSubjects() {
-    const target = subjects.semesters.find(element => element.name === activeSemester);
+    const contentWrapper = document.createElement('div');
+    contentWrapper.className = 'row-content';
 
-    if(!(subjects.semesters.find(element => element.name === activeSemester)?.grades.length > 0)) {
-        emptyTable(document.getElementById('table'));
-        let newTR = document.createElement('tr');
-        newTR.id = 'emptyTable';
-        document.getElementById('table').appendChild(newTR);
+    if(content instanceof Node) {
+        contentWrapper.appendChild(content);
+    }
+    else if(content !== undefined && content !== null) {
+        contentWrapper.textContent = content;
+    }
 
-        let newTH = document.createElement('th');
-        newTH.textContent = text('table.noGrades');
-        document.getElementById('emptyTable').appendChild(newTH);
+    cell.appendChild(contentWrapper);
+
+    return cell;
+}
+
+function createActionsCell() {
+    const cell = document.createElement('td');
+    cell.className = 'actions-cell';
+
+    const actions = document.createElement('div');
+    actions.className = 'row-actions';
+
+    const edit = document.createElement('button');
+    edit.className = 'editIcon';
+    edit.setAttribute('aria-label', text('table.edit'));
+
+    const editIcon = document.createElement('i');
+    editIcon.className = 'edit-icon';
+    edit.appendChild(editIcon);
+
+    const remove = document.createElement('button');
+    remove.className = 'removeIcon';
+    remove.setAttribute('aria-label', text('table.delete'));
+
+    const removeIcon = document.createElement('i');
+    removeIcon.className = 'delete-icon';
+    remove.appendChild(removeIcon);
+
+    actions.append(edit, remove);
+    cell.appendChild(actions);
+
+    return cell;
+}
+
+function createTableRow({
+    id,
+    className = '',
+    dataset = {},
+    cells = [],
+    actions = true
+}) {
+    const row = document.createElement('tr');
+
+    if(id) row.id = id;
+    row.className = className;
+
+    Object.entries(dataset).forEach(([key, value]) => {
+        if(value !== undefined && value !== null) {
+            row.dataset[key] = value;
+        }
+    });
+
+    cells.forEach(cell => {
+        row.appendChild(createCell(
+            cell.content,
+            cell.tag || 'td',
+            cell.className || ''
+        ));
+    });
+
+    if(actions) {
+        row.appendChild(createActionsCell());
+        row.classList.add('swipe-row');
+    }
+
+    return row;
+}
+
+function loadSemesters() {
+    const table = document.getElementById('table');
+    const fragment = document.createDocumentFragment();
+
+    emptyTable(table);
+
+    if(subjects.semesters.length === 0) {
+        const row = document.createElement('tr');
+        row.classList.add('emptyTable');
+        row.appendChild(createCell(text('table.noSchoolyear'), 'th'));
+        table.appendChild(row);
         return;
     }
 
-    emptyTable(document.getElementById('table'));
+    sortIcon(subjects.sorted?.mode, subjects.sorted?.order);
+
+    const avg = [];
+
+    subjects.semesters.forEach(semester => {
+        const innerAvg = getAvgArray(semester.grades);
+        const calcAvg = calculateAvgFromArray(innerAvg);
+
+        if(parseFloat(calcAvg)) avg.push(parseFloat(calcAvg));
+
+        const row = createTableRow({
+            id: createSafeId(semester.name),
+            className: 'semesterTR',
+            dataset: { semester: semester.name },
+            cells: [
+                { content: semester.name, tag: 'th' },
+                { content: parseFloat(calcAvg) ? calcAvg : '' }
+            ]
+        });
+
+        fragment.appendChild(row);
+    });
+
+    const total = calculateAvgFromArray(avg);
+    const totalRow = createTableRow({
+        id: 'total',
+        className: 'semesterTR',
+        actions: false,
+        cells: [
+            { content: text('table.total'), tag: 'th' },
+            { content: parseFloat(total) ? total : '' }
+        ]
+    });
+
+    fragment.appendChild(totalRow);
+    table.appendChild(fragment);
+    replaceIcons();
+}
+
+function createGradeRow(grade, subject, count, count2, parentClasses) {
+    const row = createTableRow({
+        id: createSafeId(activeSemester, subject.name, count, (count2 !== undefined ? count2 : '')),
+        className: `${parentClasses} hiddenTr${count2 !== undefined ? ' inExam' : ''}`,
+        dataset: {
+            semester: activeSemester,
+            name: subject.name,
+            count,
+            innerCount: count2
+        },
+        cells: [
+            { content: grade.description },
+            { content: grade.grade },
+            ...(settings.showMultiplier ? [{ content: grade.weight + 'x' }] : [])
+        ]
+    });
+
+    if(count2 !== undefined) {
+        row.classList.add(createSafeId(activeSemester, subject.name, count));
+    }
+
+    return row;
+}
+
+function loadSubjects() {
+    const table = document.getElementById('table');
+    const fragment = document.createDocumentFragment();
+
+    const target = subjects.semesters.find(
+        element => element.name === activeSemester
+    );
+
+    emptyTable(table);
+
+    if(!target?.grades.length) {
+        const row = document.createElement('tr');
+        row.classList.add('emptyTable');
+        row.appendChild(createCell(text('table.noGrades'), 'th'));
+        table.appendChild(row);
+        return;
+    }
 
     sortIcon(target.sorted?.mode, target.sorted?.order);
 
-    let avg = [];
-    subjects.semesters.find(element => element.name === activeSemester).grades.forEach(subject => {
-        let newTR = document.createElement('tr');
-        newTR.dataset.semester = activeSemester;
-        newTR.dataset.name = subject.name;
-        newTR.id = activeSemester + subject.name;
-        newTR.className = 'subjTR';
-        document.getElementById('table').appendChild(newTR);
+    const avg = [];
 
+    target.grades.forEach(subject => {
+        const calcAvg = calculateAvg(subject.grades, subject.examWeight);
 
-        let newSubjDiv = document.createElement('div');
-        newSubjDiv.classList = 'gradeHeader';
+        if(parseFloat(calcAvg)) avg.push(parseFloat(calcAvg));
 
-        let toolDiv = document.createElement('div');
-        toolDiv.classList = `transparent`;
+        // Subject row
+        fragment.appendChild(createTableRow({
+            id: createSafeId(activeSemester, subject.name),
+            className: 'subjTR',
+            dataset: {
+                semester: activeSemester,
+                name: subject.name
+            },
+            cells: [
+                { content: subject.name, tag: 'th' },
+                { content: parseFloat(calcAvg) ? calcAvg : '' }
+            ]
+        }));
 
-        let editBtn = document.createElement('i');
-        editBtn.classList = `edit-icon editIcon`;
-        toolDiv.appendChild(editBtn);
+        // Individual grades and exams
+        subject.grades.forEach((gradesArray, count) => {
+            const isExam = Array.isArray(gradesArray);
 
-        let removeBtn = document.createElement('i');
-        removeBtn.classList = `delete-icon removeIcon`;
-        toolDiv.appendChild(removeBtn);
+            const parentClasses = createSafeId(activeSemester, subject.name);
 
-        let newSubj = document.createElement('th');
-        newSubj.textContent = subject.name;
-        newSubjDiv.appendChild(toolDiv);
-        newSubjDiv.appendChild(newSubj);
-        document.getElementById(activeSemester + subject.name).appendChild(newSubjDiv);
+            if(isExam) {
+                fragment.appendChild(createTableRow({
+                    id: createSafeId(activeSemester, subject.name, count),
+                    className: `${parentClasses} hiddenTr`,
+                    dataset: {
+                        semester: activeSemester,
+                        name: subject.name,
+                        count
+                    },
+                    actions: false,
+                    cells: [
+                        { content: settings.examName },
+                        { content: calculateAvg(gradesArray, 1) }
+                    ]
+                }));
 
-        let calcAvg = calculateAvg(subject.grades, subject.examWeight);
-        if(parseFloat(calcAvg)) {
-            let newAvg = document.createElement('td');
-            newAvg.textContent = calcAvg;
-            avg.push(parseFloat(calcAvg));
-            document.getElementById(activeSemester + subject.name).appendChild(newAvg);
-        }
-
-        let count = -1;
-        subject.grades.forEach(gradesArray => {
-            count ++;
-            let newTr = document.createElement('tr');
-            newTr.dataset.semester = activeSemester;
-            newTr.dataset.name = subject.name;
-            newTr.dataset.count = count;
-            newTr.id = activeSemester + subject.name + count;
-            newTr.classList = activeSemester + subject.name + ' hiddenTr';
-            document.getElementById('table').appendChild(newTr);
-
-            if (Array.isArray(gradesArray)) {
-                let newTd = document.createElement('td');
-                newTd.textContent = settings.examName;
-                document.getElementById(activeSemester + subject.name + count).appendChild(newTd);
-
-                newTd = document.createElement('td');
-                newTd.textContent = calculateAvg(gradesArray, 1);
-                document.getElementById(activeSemester + subject.name + count).appendChild(newTd);
-
-                let count2 = -1;
-                gradesArray.forEach(element => {
-                    count2 ++;
-                    let newTr = document.createElement('tr');
-                    newTr.dataset.semester = activeSemester;
-                    newTr.dataset.name = subject.name;
-                    newTr.dataset.count = count;
-                    newTr.dataset.innerCount = count2;
-                    newTr.id = activeSemester + subject.name + count + count2;
-                    newTr.classList = activeSemester + subject.name + ' ' + activeSemester + subject.name + count + ' hiddenTr' + ' inExam';
-                    document.getElementById('table').appendChild(newTr);
-
-                    let newGrdDiv = document.createElement('div');
-                    newGrdDiv.classList = 'gradeHeader';
-
-                    let toolDiv = document.createElement('div');
-                    toolDiv.classList = `transparent`;
-
-                    let editBtn = document.createElement('i');
-                    editBtn.classList = `edit-icon editIcon`;
-                    toolDiv.appendChild(editBtn);
-
-                    let removeBtn = document.createElement('i');
-                    removeBtn.classList = `delete-icon removeIcon`;
-                    toolDiv.appendChild(removeBtn);
-
-                    let newGrd = document.createElement('td');
-                    newGrd.textContent = element.description;
-                    newGrdDiv.appendChild(toolDiv);
-                    newGrdDiv.appendChild(newGrd);
-                    document.getElementById(activeSemester + subject.name + count + count2).appendChild(newGrdDiv);
-
-                    let gradeDiv = document.createElement('div');
-                    gradeDiv.classList = 'gradeDiv';
-
-                    newGrd = document.createElement('td');
-                    newGrd.textContent = element.grade;
-                    gradeDiv.appendChild(newGrd);
-
-                    if(settings.showMultiplier) {
-                        newGrd = document.createElement('td');
-                        newGrd.textContent = element.weight + 'x';
-                        gradeDiv.appendChild(newGrd);
-                    }
-
-                    document.getElementById(activeSemester + subject.name + count + count2).appendChild(gradeDiv);
+                gradesArray.forEach((grade, count2) => {
+                    fragment.appendChild(createGradeRow(grade, subject, count, count2, parentClasses));
                 });
             }
             else {
-                let newGrdDiv = document.createElement('div');
-                newGrdDiv.classList = 'gradeHeader';
-
-                let toolDiv = document.createElement('div');
-                toolDiv.classList = `transparent`;
-
-                let editBtn = document.createElement('i');
-                editBtn.classList = `edit-icon editIcon`;
-                toolDiv.appendChild(editBtn);
-
-                let removeBtn = document.createElement('i');
-                removeBtn.classList = `delete-icon removeIcon`;
-                toolDiv.appendChild(removeBtn);
-
-                let newGrd = document.createElement('td');
-                newGrd.textContent = gradesArray.description;
-                newGrdDiv.appendChild(toolDiv);
-                newGrdDiv.appendChild(newGrd);
-                document.getElementById(activeSemester + subject.name + count).appendChild(newGrdDiv);
-
-                let gradeDiv = document.createElement('div');
-                gradeDiv.classList = 'gradeDiv';
-
-                newGrd = document.createElement('td');
-                newGrd.textContent = gradesArray.grade;
-                gradeDiv.appendChild(newGrd);
-
-                if(settings.showMultiplier) {
-                    newGrd = document.createElement('td');
-                    newGrd.textContent = gradesArray.weight + 'x';
-                    gradeDiv.appendChild(newGrd);
-                }
-
-                document.getElementById(activeSemester + subject.name + count).appendChild(gradeDiv);
+                fragment.appendChild(createGradeRow(gradesArray, subject, count, undefined, parentClasses));
             }
         });
     });
 
-    let newTR = document.createElement('tr');
-    newTR.id = 'total';
-    newTR.className = 'subjTR';
-    document.getElementById('table').appendChild(newTR);
+    // Total row
+    const total = calculateAvgFromArray(avg);
+    fragment.appendChild(createTableRow({
+        id: 'total',
+        className: 'subjTR',
+        actions: false,
+        cells: [
+            { content: text('table.total'), tag: 'th' },
+            { content: parseFloat(total) ? total : '' }
+        ]
+    }));
 
-    let newSubj = document.createElement('th');
-    newSubj.textContent = text('table.total');
-    document.getElementById('total').appendChild(newSubj);
-
-    let calcAvg = calculateAvgFromArray(avg);
-    if(parseFloat(calcAvg)) {
-        let newAvg = document.createElement('td');
-        let calcAvg = calculateAvgFromArray(avg);
-        newAvg.textContent = calcAvg;
-        document.getElementById('total').appendChild(newAvg);
-    }
-
+    table.appendChild(fragment);
     replaceIcons();
 }
 
-/*function loadSubjects() {
-    emptyTable(document.getElementById('table'));
-        subjects.forEach(subject => {
-            console.log(activeSemester + subject.name);
-            
-            let newTR = document.createElement('tr');
-            newTR.id = activeSemester + subject.name;
-            document.getElementById('table').appendChild(newTR);
-
-            let newSubj = document.createElement('th');
-            newSubj.textContent = activeSemester + subject.name;
-            document.getElementById(activeSemester + subject.name).appendChild(newSubj);
-
-            subject.grades.forEach(gradesArray => {
-                console.log(gradesArray.grade);
-
-                let newGrd = document.createElement('td');
-                newGrd.textContent = gradesArray.grade;
-                document.getElementById(activeSemester + subject.name).appendChild(newGrd);
-            });
-            console.log(calculateAvg(subject.grades));
-
-            let newAvg = document.createElement('td');
-            newAvg.textContent = calculateAvg(subject.grades);
-            document.getElementById(activeSemester + subject.name).appendChild(newAvg);
-        });
-}*/
+function createSafeId(...parts) {
+    return parts.map(part =>
+        String(part).replace(/[^a-zA-Z0-9_-]/g, '_')
+    ).join('-');
+}
 
 function emptyTable(el) {
     el.innerHTML = "";
@@ -626,7 +665,6 @@ function save() {
             else {
                 subjects.semesters.find(element => element.name === activeSemester).grades.find(element => element.name === addVar[0]).grades[addVar[1]] = newGrade;
             }
-            toggleEditing();
             break;
         case 'editsemester':
             name = document.getElementById('addSess').value;
@@ -644,7 +682,6 @@ function save() {
             }
 
             subjects.semesters[addVar].name = name;
-            toggleEditing();
             break;
         case 'editSubject':
             if (document.getElementById('focusedSubj').value == '') {
@@ -659,7 +696,6 @@ function save() {
             }
 
             subjects.semesters.find(semester => semester.name == activeSemester).grades[addVar].name = name;
-            toggleEditing();
             break;
         default:
             break;
@@ -788,88 +824,6 @@ function fileAccessPromise(dialog) {
     });
 }
 
-function toggleEditing() {
-    if(editing) {
-        editing = false;
-        document.documentElement.style.setProperty('--editing', 'none');
-        return;
-    }
-    editing = true;
-    document.documentElement.style.setProperty('--editing', 'block');
-}
-
-function loadsemester() {
-    if(!subjects.semesters.length > 0) {
-        emptyTable(document.getElementById('table'));
-        let newTR = document.createElement('tr');
-        newTR.id = 'emptyTable';
-        document.getElementById('table').appendChild(newTR);
-
-        let newTH = document.createElement('th');
-        newTH.textContent = text('table.noSchoolyear');
-        document.getElementById('emptyTable').appendChild(newTH);
-        return;
-    }
-
-    emptyTable(document.getElementById('table'));
-
-    sortIcon(subjects.sorted?.mode, subjects.sorted?.order);
-
-    let avg = [];
-    subjects.semesters.forEach(semester => {
-        let newTR = document.createElement('tr');
-        newTR.id = semester.name;
-        newTR.className = 'semesterTR';
-        document.getElementById('table').appendChild(newTR);
-
-        let newGrdDiv = document.createElement('div');
-
-        let toolDiv = document.createElement('div');
-        toolDiv.classList = `transparent`;
-
-        let editBtn = document.createElement('i');
-        editBtn.classList = `edit-icon editIcon`;
-        toolDiv.appendChild(editBtn);
-
-        let removeBtn = document.createElement('i');
-        removeBtn.classList = `delete-icon removeIcon`;
-        toolDiv.appendChild(removeBtn);
-
-        let newSess = document.createElement('th');
-        newSess.textContent = semester.name;
-        newGrdDiv.appendChild(toolDiv);
-        newGrdDiv.appendChild(newSess);
-        document.getElementById(semester.name).appendChild(newGrdDiv);
-
-        let innerAvg = getAvgArray(semester.grades);
-        let calcAvg = calculateAvgFromArray(innerAvg);
-        if(parseFloat(calcAvg)) {
-            let newAvg = document.createElement('td');
-            newAvg.textContent = calcAvg;
-            avg.push(parseFloat(calcAvg));
-            document.getElementById(semester.name).appendChild(newAvg);
-        }
-    });
-
-    let newTR = document.createElement('tr');
-    newTR.id = 'total';
-    newTR.className = 'semesterTR';
-    document.getElementById('table').appendChild(newTR);
-
-    let newSubj = document.createElement('th');
-    newSubj.textContent = text('table.total');
-    document.getElementById('total').appendChild(newSubj);
-
-    let calcAvg = calculateAvgFromArray(avg);
-    if(parseFloat(calcAvg)) {
-        let newAvg = document.createElement('td');
-        newAvg.textContent = calcAvg;
-        document.getElementById('total').appendChild(newAvg);
-    }
-
-    replaceIcons();
-}
-
 function getAvgArray(array) {
     let avgArray = [];
     array.forEach(subject => {
@@ -928,7 +882,7 @@ function switchScene(target) {
             document.getElementById('offline').checked = settings.offline;
             break;
         case 'semesters':
-            loadsemester();
+            loadSemesters();
             document.getElementById('semesterLink').style.display = 'none';
             scene = 'semesters';
             activeSemester = undefined;
@@ -1605,10 +1559,6 @@ function init() {
             })
         });
 
-        document.querySelectorAll('.options-icon').forEach(element => {
-            element.addEventListener('click', toggleEditing);
-        });
-
         document.getElementById('sortIcon').addEventListener('click', sortMenu);
 
         document.querySelectorAll('button.scene').forEach(element => {
@@ -1621,128 +1571,7 @@ function init() {
 
         document.getElementById('deleteButton').addEventListener('click', deleteData);
 
-        document.getElementById('table').addEventListener('click', async function(e) {
-            const target = e.target.closest('tr');
-            const icon = e.target.closest('i');
-            if(icon && icon.classList.contains('editIcon')) {
-                const id = target.id;
-                /*let subjectName = id.replace(new RegExp(activeSemester, 'g'), ''); //removes activeSemester from name string
-                let subject = subjectName.replace(/\d+$/, ''); // string with removed numbers at the end
-                let index = subjectName.match(/\d+$/); //int with only the numbers at the end*/
-                const data = target.dataset;
-                let subject = data.name;
-                let index = data.count;
-                let index2 = data.innerCount;
-                let grade;
-
-                if(scene == 'semesters') { //if semester
-                    let semester = subjects.semesters.find(element => element.name == id);
-                    let index = subjects.semesters.indexOf(semester);
-                    editsemesterScene(semester, index);
-                    return;
-                }
-
-                if(!index) { //if no index: subject instead of 
-                    let dir = subjects.semesters.find(semester => semester.name === activeSemester).grades;
-                    let subjectObj = dir.find(element => element.name === subject);
-                    let index = dir.indexOf(subjectObj);
-                    editSubjectScene(subjectObj, index);
-                    return;
-                }
-
-                if(index2) { //2 indices means Schulaufgabe
-                    grade = subjects.semesters.find(element => element.name === activeSemester).grades.find(element => element.name === subject).grades[index][index2];
-                }
-                else {
-                    grade = subjects.semesters.find(element => element.name === activeSemester).grades.find(element => element.name === subject).grades[index];
-                }
-
-                editScene(grade, `["${subject}", ${index}${index2 ? `, ${index2}` : ``}]`);
-            }
-            else if (icon && icon.classList.contains('removeIcon')) {
-                const id = target.id;
-                /*let subjectName = id.replace(new RegExp(activeSemester, 'g'), ''); //removes activeSemester from name string
-                let subject = subjectName.replace(/\d+$/, ''); // string with removed numbers at the end
-                let index = subjectName.match(/\d+$/); //int with only the numbers at the end*/
-                const data = target.dataset;
-                let subject = data.name;
-                let index = data.count;
-                let index2 = data.innerCount;
-                let subjectsIndex;
-                let dir;
-
-                if(scene == 'semesters') { //if semester
-                    dir = subjects.semesters;
-                    const semester = subjects.semesters.find(semester => semester.name == id);
-                    subjectsIndex = subjects.semesters.indexOf(semester);
-                }
-                else {
-                    dir = subjects.semesters.find(element => element.name === activeSemester).grades;
-
-                    if(!index) { //if no index: subject instead of grade
-                        let grade = dir.find(element => element.name === subject);
-                        subjectsIndex = dir.indexOf(grade);
-                    }
-                    else if(index2) {
-                        dir = dir.find(element => element.name === subject).grades[index];
-                        subjectsIndex = dir[index2];
-                    }
-                    else {
-                        dir = dir.find(element => element.name === subject).grades;
-                        subjectsIndex = index;
-                    }
-                }
-
-                if(!(await getConfirm(`Really delete?`))) return;
-
-                dir.splice(subjectsIndex, 1)
-                
-                onDataChanged();
-
-                toggleEditing();
-
-                if(scene == 'semesters') {
-                    loadsemester();
-                    return;
-                }
-                loadSubjects();
-            }
-            else if (target && target.tagName === 'TR') {
-                if(target.className.includes('semesterTR') && !(target.id == 'total')) {
-                    activeSemester = target.id;
-                    settings.activeSemester = activeSemester;
-                    DataManager.storage.set('settings', settings);
-                    document.getElementById('semesterLink').textContent = '< ' + activeSemester;
-                    switchScene('main');
-                }
-                else {
-                    let id = target.id;
-                    let elements = document.getElementsByClassName(id);
-                    if(!(elements.length == 0)) {
-                        toggleAll(elements);
-                        if(!(/.*\d$/.test(id))) { //false if digit on last position
-                            for (let i = 0; i < elements.length; i++) {
-                                let className = elements[i].className;
-                                if (className.includes('inExam')) elements[i].style.display = 'none';
-                            };
-                        }
-                    }
-                    /*else {
-                        if(!editing) return;
-                        console.log(id);
-                        let subjectName = id.replace(new RegExp(activeSemester, 'g'), '');
-                        let subject = subjectName.replace(/\d+$/, ''); // string with removed numbers at the end
-                        let index = subjectName.match(/\d+$/); //int with only the numbers at the end
-
-                        console.log(subjectName + '; ' + subject + '; ' + index);
-
-                        let grade = subjects.find(element => element.name === activeSemester).grades.find(element => element.name === subject).grades[index];
-
-                        editScene(grade, `["${subject}", ${index}]`);
-                    }*/
-                }
-            }
-        });
+        addTableListeners();
 
         document.addEventListener('keyup', function(event) {
             switch (event.key) {
@@ -1825,7 +1654,7 @@ function init() {
                 console.log(data);
                 settings = data.message;
                 DataManager.storage.set('settings', settings);
-                loadsemester();
+                loadSemesters();
             }
             if(data.from === 'gradia' && data.type === 'request' && data.message === 'settings' && identifier < 0) {
                 app_channel.postMessage({
@@ -1878,6 +1707,302 @@ function init() {
             DataManager.file.export({ data: subjects, format: 'gradia-grd'});
         })
         document.getElementById('loading-error').innerHTML = `<i>${error}</i><br>An error occurred during initialization. Please send this error to our support.<br>You can still download your data by clicking on the Gradia logo.`;
+    }
+}
+
+function addTableListeners() {
+    const table = document.getElementById('table');
+    
+    let startX = 0;
+    let startY = 0;
+    let currentX = 0;
+    let isSwiping = false;
+    let suppressedSwipeClick = null;
+    let swipeTarget = null;
+
+    let maxSwipe = 0;
+    let threshold = 0;
+
+    function updateSwipeWidth(row) {
+        const actionsCell = row.querySelector('.actions-cell');
+        if (!actionsCell) return false;
+
+        maxSwipe = actionsCell.getBoundingClientRect().width;
+        threshold = maxSwipe / 2;
+
+        return maxSwipe > 0;
+    }
+
+    table.style.touchAction = 'pan-y';
+
+    table.addEventListener('pointerdown', (e) => {
+        if (e.pointerType === 'touch' && !e.isPrimary) return;
+        if (e.target.closest('.actions-cell')) return;
+        const row = e.target.closest('.swipe-row');
+        if (!row) return;
+        if (!updateSwipeWidth(row)) return;
+
+        startX = e.clientX;
+        startY = e.clientY;
+        currentX = 0;
+        isSwiping = false;
+        swipeTarget = row;
+
+        setRowTransition(row, false)
+    });
+
+    table.addEventListener('pointermove', (e) => {
+        if (!swipeTarget) return;
+
+        const diffX = e.clientX - startX;
+        const diffY = e.clientY - startY;
+
+        // Determine swipe direction
+        if (!isSwiping) {
+            if (Math.abs(diffY) > Math.abs(diffX)) {
+                setRowTransition(swipeTarget, false);
+                swipeTarget = null;
+                return;
+            }
+
+            if (Math.abs(diffX) < 5) return;
+
+            isSwiping = true;
+        }
+
+        // Only allow horizontal movement
+        e.preventDefault();
+
+        // Limit movement between -maxSwipe and 0px
+        currentX = Math.max(-maxSwipe, Math.min(0, diffX));
+
+        // Allow an already opened row to close
+        if (swipeTarget.classList.contains('actions-visible')) {
+            currentX = Math.max(-maxSwipe, Math.min(0, -maxSwipe + diffX));
+        }
+
+        moveRow(swipeTarget, currentX);
+    });
+
+    table.addEventListener('pointerup', () => {
+        if (!swipeTarget) return;
+
+        const row = swipeTarget;
+
+        setRowTransition(row, true)
+
+        if (isSwiping) {
+            if (currentX <= -threshold) {
+                row.classList.add('actions-visible');
+                moveRow(row, -maxSwipe);
+            } else {
+                row.classList.remove('actions-visible');
+                moveRow(row, 0);
+            }
+            closeAllActions(row);
+
+            suppressedSwipeClick = {
+                row,
+                expires: performance.now() + 300
+            };
+        } else {
+            setRowTransition(row, false);
+        }
+
+        swipeTarget = null;
+        isSwiping = false;
+    });
+    
+    table.addEventListener('pointercancel', () => {
+        if (!swipeTarget) return;
+
+        const row = swipeTarget;
+
+        const wasOpen = row.classList.contains('actions-visible');
+        setRowTransition(row, true);
+        moveRow(row, wasOpen ? -maxSwipe : 0);
+
+        swipeTarget = null;
+        isSwiping = false;
+        suppressedSwipeClick = null;
+    });
+
+    table.addEventListener('click', async function(e) {
+        if (suppressedSwipeClick) {
+            const matchesRow =
+                e.target.closest('tr') === suppressedSwipeClick.row;
+
+            const notExpired =
+                performance.now() <= suppressedSwipeClick.expires;
+
+            if (matchesRow && notExpired && e.detail !== 0) {
+                suppressedSwipeClick = null;
+                e.preventDefault();
+                e.stopPropagation();
+                return;
+            }
+
+            if (!notExpired) {
+                suppressedSwipeClick = null;
+            }
+        }
+        const row = e.target.closest('tr');
+        const button = e.target.closest('button');
+        if(button && button.classList.contains('editIcon')) {
+            closeAllActions();
+            editRow(row);
+        }
+        else if (button && button.classList.contains('removeIcon')) {
+            closeAllActions();
+            deleteRow(row);
+        }
+        else if (row && row.tagName === 'TR') {
+            closeAllActions();
+            if(row.classList.contains('semesterTR') && !(row.id === 'total')) {
+                activeSemester = row.dataset.semester;
+                settings.activeSemester = activeSemester;
+                DataManager.storage.set('settings', settings);
+                document.getElementById('semesterLink').textContent = '< ' + activeSemester;
+                switchScene('main');
+            }
+            else {
+                let id = row.id;
+                let elements = document.getElementsByClassName(id);
+                if(elements.length === 0) return;
+                toggleAll(elements);
+                if(!(/.*\d$/.test(id))) { //false if digit on last position
+                    for (let i = 0; i < elements.length; i++) {
+                        let classList = elements[i].classList;
+                        if (classList.contains('inExam')) elements[i].style.display = 'none';
+                    };
+                }
+            }
+        }
+    });
+
+    function closeAllActions(except) {
+        table.querySelectorAll('.actions-visible').forEach(element => {
+                if (element === except) return;
+                setRowTransition(element, true);
+                element.classList.remove('actions-visible');
+                moveRow(element, 0);
+            });
+    }
+    function moveRow(row, x) {
+        row.querySelectorAll(':scope > th, :scope > td:not(.actions-cell)')
+            .forEach(cell => {
+                cell.style.transform = `translateX(${x}px)`;
+            });
+
+        const actionsCell = row.querySelector('.actions-cell');
+        if (!actionsCell) return;
+
+        const progress = Math.min(1, Math.abs(x) / maxSwipe);
+
+        // Slightly delayed opacity reveal
+        const opacity = Math.max(0, (progress - 0.1) / 0.9);
+
+        actionsCell.style.visibility = progress > 0 ? 'visible' : 'hidden';
+        actionsCell.style.opacity = opacity;
+
+        const actions = actionsCell.querySelector('.row-actions');
+        if(!actions) return;
+
+        // Buttons follow the finger directly
+        actions.style.transform = `translateX(${maxSwipe * (1 - progress)}px)`;
+    }
+    function setRowTransition(row, enabled) {
+        const value = enabled ? 'transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1)' : 'none';
+
+        row.querySelectorAll(':scope > th, :scope > td:not(.actions-cell), .row-actions')
+            .forEach(element => {
+                element.style.transition = value;
+            });
+
+        const actionsCell = row.querySelector('.actions-cell');
+
+        if (actionsCell) {
+            actionsCell.style.transition = enabled
+                ? 'opacity 0.2s ease'
+                : 'none';
+        }
+    }
+    function editRow(target) {
+        const id = target.id;
+        const data = target.dataset;
+
+        let subject = data.name;
+        let index = data.count;
+        let index2 = data.innerCount;
+        let grade;
+
+        if(scene == 'semesters') { //if semester
+            let semester = subjects.semesters.find(element => element.name == id);
+            let index = subjects.semesters.indexOf(semester);
+            editsemesterScene(semester, index);
+            return;
+        }
+
+        if(!index) { //if no index: subject instead of 
+            let dir = subjects.semesters.find(semester => semester.name === activeSemester).grades;
+            let subjectObj = dir.find(element => element.name === subject);
+            let index = dir.indexOf(subjectObj);
+            editSubjectScene(subjectObj, index);
+            return;
+        }
+
+        if(index2) { //2 indices means Schulaufgabe
+            grade = subjects.semesters.find(element => element.name === activeSemester).grades.find(element => element.name === subject).grades[index][index2];
+        }
+        else {
+            grade = subjects.semesters.find(element => element.name === activeSemester).grades.find(element => element.name === subject).grades[index];
+        }
+
+        editScene(grade, `["${subject}", ${index}${index2 ? `, ${index2}` : ``}]`);
+    }
+    async function deleteRow(target) {
+        const id = target.id;
+        const data = target.dataset;
+
+        let subject = data.name;
+        let index = data.count;
+        let index2 = data.innerCount;
+        let subjectsIndex;
+        let dir;
+
+        if(scene == 'semesters') { //if semester
+            dir = subjects.semesters;
+            const semester = subjects.semesters.find(semester => semester.name == id);
+            subjectsIndex = subjects.semesters.indexOf(semester);
+        }
+        else {
+            dir = subjects.semesters.find(element => element.name === activeSemester).grades;
+
+            if(!index) { //if no index: subject instead of grade
+                let grade = dir.find(element => element.name === subject);
+                subjectsIndex = dir.indexOf(grade);
+            }
+            else if(index2) {
+                dir = dir.find(element => element.name === subject).grades[index];
+                subjectsIndex = dir[index2];
+            }
+            else {
+                dir = dir.find(element => element.name === subject).grades;
+                subjectsIndex = index;
+            }
+        }
+
+        if(!(await getConfirm(`Really delete?`))) return;
+
+        dir.splice(subjectsIndex, 1)
+        
+        onDataChanged();
+
+        if(scene == 'semesters') {
+            loadSemesters();
+            return;
+        }
+        loadSubjects();
     }
 }
 

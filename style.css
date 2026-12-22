@@ -9,7 +9,6 @@
     --background-color: var(--dark-color);
     --font-color: var(--bright-color);
     --brand-color: #9A7AA0;
-    --editing: none;
     --encryptedFileDisplay: none;
 
     --main-font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -294,26 +293,50 @@ input[type=checkbox] {
 #table {
     width: 90%;
     max-width: min(90%, 120vh);
-    margin:  0 0 19vw 0;
-    overflow: hidden;
+    margin: 0 0 19vw 0;
+    overflow: visible;
     overflow-wrap: anywhere;
+
+    --actions-gap: 0.6rem;
+    --actions-width: calc(2 * 1rem + 1.2rem + var(--actions-gap)); /* 2 square icons with 1rem size, space to right and gap*/
 }
 
 #table tr {
     display: flex;
     width: 100%;
-    justify-content: space-between;
-    column-gap: 30px;
+    justify-content: flex-start;
+    column-gap: 0;
     margin-top: 15px;
     padding-top: 15px;
     border-top: solid 2px var(--font-color);
     cursor: pointer;
 }
 
-#table tr div {
+/* First data cell: takes all remaining space */
+#table tr:not(.emptyTable) > :first-child {
+    flex: 1 1 0;
+    min-width: 0;
+    text-align: left;
+}
+
+/* Remaining data cells: keep their natural width */
+#table tr > :not(:first-child):not(.actions-cell) {
+    flex: 0 0 auto;
+    min-width: fit-content;
+    text-align: left;
+}
+
+/* Cell content */
+#table tr .row-content {
     display: flex;
-    justify-content: left;
+    justify-content: flex-start;
     align-items: center;
+    width: 100%;
+    min-width: 0;
+}
+
+#table tr > :not(:first-child) .row-content {
+    justify-content: center;
 }
 
 #table tr .gradeHeader {
@@ -328,19 +351,14 @@ input[type=checkbox] {
     gap: 1rem;
 }
 
-#table tr div i {
-    margin-right: 20px;
-    display: var(--editing);
-    font-size: 0.8rem;
-}
-
 #table tr:first-of-type {
     padding-top: 0;
     border: none;
 }
 
+/* Total row */
 #table #total {
-    margin-top: 20px; /*Account for double-border*/
+    margin-top: 20px;
     border-top: solid 1.75px var(--font-color);
     position: relative;
 }
@@ -354,18 +372,88 @@ input[type=checkbox] {
     width: 100%;
 }
 
+/* Table cells */
 #table th {
-    text-align: left;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
 }
 
 #table td {
-    text-align: left;
     display: flex;
     justify-content: center;
     align-items: center;
-    min-width: fit-content;
 }
 
+#table th,
+#table td:not(.actions-cell) {
+    overflow: hidden;
+    min-width: 0;
+}
+
+/* Action cell */
+#table .actions-cell {
+    position: absolute;
+    top: 0px;
+    right: 0;
+    bottom: 0;
+    width: var(--actions-width);
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-end;
+    padding: 0;
+    overflow: hidden;
+    border: none;
+    visibility: hidden;
+    opacity: 0;
+}
+
+#table tr.semesterTR .actions-cell, #table tr.subjTR .actions-cell {
+    top: 15px;
+}
+
+#table tr:first-of-type .actions-cell {
+    top: 0;
+}
+
+#table .row-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--actions-gap);
+    width: var(--actions-width);
+    height: 100%;
+}
+
+#table .row-actions button {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    background: transparent;
+    color: var(--font-color);
+    padding: 0;
+    cursor: pointer;
+}
+
+
+/* Swipe */
+#table .swipe-row {
+    position: relative;
+    overflow: visible;
+}
+
+#table .swipe-row > th,
+#table .swipe-row > td:not(.actions-cell) {
+    transform: translateX(0);
+}
+
+#table .swipe-row.actions-visible .actions-cell {
+    visibility: visible;
+}
+
+/* Hidden rows */
 #table .hiddenTr {
     display: none;
     padding: 0 0 0 10%;
@@ -377,14 +465,16 @@ input[type=checkbox] {
     padding-left: 20%;
 }
 
-#emptyTable {
+/* Empty table */
+#table tr.emptyTable {
     height: calc(70vh - 19vw);
     width: 100%;
     justify-content: center;
     align-items: center;
+    cursor: default;
 }
 
-#emptyTable th {
+#table tr.emptyTable th, #table tr.emptyTable div.row-content {
     text-align: center;
     display: block;
     width: 100%;
@@ -685,7 +775,7 @@ label {
         padding-left: 100px;
     }
 
-    #emptyTable {
+    #table tr.emptyTable {
         height: calc(70vh - 100px);
     }
 }
