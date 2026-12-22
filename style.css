@@ -524,14 +524,21 @@ dialog form > div div {
     gap: 10px;
 }
 
-dialog button, dialog input {
+dialog button, dialog input, dialog select {
     border-radius: 10px;
     border: none;
-    padding: 7px;
+    padding: 10px 15px;
     font-size: 0.8rem;
-    background: #fff;
     color: #000;
     flex: 1;
+}
+
+dialog button {
+    background: #fff;
+}
+
+dialog select {
+    padding-right: 36px;
 }
 
 dialog form > div select, dialog form > div input {
@@ -576,9 +583,7 @@ dialog form > div select, dialog form > div input {
     border-radius: 0;
     border: none;
     border-right: solid 1.5px #000;
-    padding: 7px;
     font-size: 0.8rem;
-    background: #fff;
     color: #000;
     flex: 1;
     min-width: 0;
