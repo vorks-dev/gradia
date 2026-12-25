@@ -14,11 +14,14 @@ async function resourcesToCache(resources) {
 self.addEventListener('install', (event) => {
     event.waitUntil(
         resourcesToCache([
+            'manifest.json',
             'index.html',
+            'strings.json',
             'style.css',
             'script.js',
+            '/modules/datamanager.js',
+            '/modules/crypto.js',
             './img/background.jpg',
-            '/favicon.ico'
         ])
     )
     self.skipWaiting();
