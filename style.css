@@ -317,6 +317,7 @@ input[type=checkbox] {
     flex: 1 1 0;
     min-width: 0;
     text-align: left;
+    margin-right: 0.5rem;
 }
 
 /* Remaining data cells: keep their natural width */
@@ -328,27 +329,21 @@ input[type=checkbox] {
 
 /* Cell content */
 #table tr .row-content {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
     width: 100%;
     min-width: 0;
+
+    /* Smart text truncation */
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    word-break: break-word; /* fallback */
 }
 
 #table tr > :not(:first-child) .row-content {
-    justify-content: center;
-}
-
-#table tr .gradeHeader {
-    flex: 1;
-}
-
-#table tr .gradeDiv {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-direction: row-reverse;
-    gap: 1rem;
+    text-align: center;
 }
 
 #table tr:first-of-type {
