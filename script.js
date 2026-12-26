@@ -793,7 +793,7 @@ function selectPromise(dialog) {
     return new Promise((resolve, reject) => {
         dialog.showModal();
         dialog.onclose = () => {
-            if(!(dialog.returnValue === 'true')) resolve(false);
+            if(!(dialog.returnValue === 'true')) return resolve(false);
             
             // Get the values from the select elements
             const value = document.getElementById('dialogSelect').value;
@@ -1079,35 +1079,38 @@ async function downloadMenu() {
             document.documentElement.style.setProperty('--encryptedFileDisplay', 'none');
     }
 
+    try {
+        const format = await selectDialog(text('dialogs.exportData.message'), options);
 
-    const format = await selectDialog(text('dialogs.exportData.message'), options);
-    
-    const password = document.getElementById('filePasswordInput').value;
+        if (typeof format === 'string' && Object.hasOwn(DataManager.file.formats, format)) {
+            const password = document.getElementById('filePasswordInput').value;
 
-    const encryptParameters = {password, recoveryKey}
+            const encryptParameters = {password, recoveryKey}
 
-    DataManager.file.export({data: subjects, format, encryptParameters})
-        .catch(error => {
-            switch(error.code) {
-                case 'MISSING_ENCRYPT_PARAM':
-                    alert('Missing encryption Parameters');
-                    break;
-                default:
-                    console.log(error)
-                    alert(error);
-            }
-        });
-    
-    switchScene('main');
+            await DataManager.file.export({data: subjects, format, encryptParameters})
+                .catch(error => {
+                    switch(error.code) {
+                        case 'MISSING_ENCRYPT_PARAM':
+                            alert('Missing encryption Parameters');
+                            break;
+                        default:
+                            console.log(error)
+                            alert(error);
+                    }
+                });
+            
+            switchScene('main');
+        }
+    } finally {
+        // Hide encryption UI
+        document.documentElement.style.setProperty('--encryptedFileDisplay', 'none');
+        document.getElementById('filePasswordInput').value = '';
+        document.getElementById('recoveryKey').textContent = '';
 
-    // Hide encryption UI
-    document.documentElement.style.setProperty('--encryptedFileDisplay', 'none');
-    document.getElementById('filePasswordInput').value = '';
-    document.getElementById('recoveryKey').textContent = '';
-
-    // Remove event listeners
-    document.getElementById('copyRecoveryKey').removeEventListener('click', copyHandler);
-    document.getElementById('dialogSelect').removeEventListener('change', changeHandler);
+        // Remove event listeners
+        document.getElementById('copyRecoveryKey').removeEventListener('click', copyHandler);
+        document.getElementById('dialogSelect').removeEventListener('change', changeHandler);
+    }    
 }
 
 
