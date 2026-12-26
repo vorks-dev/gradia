@@ -1,18 +1,36 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="theme-color" content="#9A7AA0">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Gradia by JVDesign allows you to calculate and organize your grades quickly and easily, even over multiple school years. Keep track of your academic performance offline and on your device, ensuring you never miss a chance to improve your grades. Take control of your educational journey with Gradia!">
-    <meta property="og:image" content="./img/ogimage.png" />
+    <meta name="description" content="Gradia by vorks. allows you to calculate and organize your grades quickly and easily, even over multiple school years. Keep track of your academic performance offline and on your device, ensuring you never miss a chance to improve your grades.">
+    <meta name="theme-color" content="#9A7AA0">
+
     <title>Gradia</title>
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
     <link rel="apple-touch-icon" href="/img/app_icon.png">
     <link rel="manifest" href="/manifest.json">
+
+    <meta name="robots" content="noindex, follow">
+    <meta name="application-name" content="Gradia">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gradia">
+    <meta property="og:title" content="Gradia - Grade Tracker">
+    <meta property="og:description" content="Calculate and organize your grades across multiple school years with Gradia.">
+    <meta property="og:url" content="https://gradia.vorks.dev/">
+    <meta property="og:image" content="https://gradia.vorks.dev/img/ogimage.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gradia - Grade Tracker">
+    <meta name="twitter:description" content="Calculate and organize your grades across multiple school years with Gradia.">
+    <meta name="twitter:image" content="https://gradia.vorks.dev/img/ogimage.png">
+
     <link rel="stylesheet" href="style.css">
 
     <style>
@@ -29,15 +47,17 @@
             align-items: center;
             z-index: 9999;
         }
+
         #loading-screen svg {
             width: 80vw;
             aspect-ratio: 1;
             max-width: 80vh;
-            fill:#957b9e;
-            fill-opacity:1;
-            stroke-width:4.50001;
-            paint-order:fill markers stroke;
+            fill: #957b9e;
+            fill-opacity: 1;
+            stroke-width: 4.50001;
+            paint-order: fill markers stroke;
         }
+
         #loading-error {
             text-align: center;
             width: 80vw;
@@ -48,44 +68,12 @@
     <script type="importmap">
         {
             "imports": {
-                "datamanager": "./modules/datamanager.js",
-                "cryptojs": "./modules/crypto.js"
+                "datamanager": "/modules/datamanager.js",
+                "cryptojs": "/modules/crypto.js"
             }
         }
     </script>
 
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "SoftwareApplication",
-            "name": "Gradia",
-            "alternateName": "Grade Tracker Gradia",
-            "operatingSystem": "Web",
-            "applicationCategory": "EducationApplication",
-            "applicationSubCategory": "StudentApplication",
-            "description": "Gradia by JVDesign lets students manage and calculate their grades across multiple school years. Track academic progress with weighted exams, offline access, and a clean, structured interface.",
-            "keywords": "grade tracker, grade calculator, school app, student planner, grade management, GPA calculator, education, semester planner, exam organizer",
-            "url": "https://jvdesign.is-a.dev/gradia/",
-            "sameAs": [
-                "https://github.com/jvdesign-dev/gradia"
-            ],
-            "screenshot": "https://jvdesign.is-a.dev/gradia/img/ogimage.png",
-            "softwareVersion": "1.1",
-            "creator": {
-                "@type": "Organization",
-                "name": "JVDesign"
-            },
-            "offers": {
-                "@type": "Offer",
-                "price": "0",
-                "priceCurrency": "EUR"
-            },
-            "browserRequirements": "Requires modern browser",
-            "inLanguage": ["de", "en"],
-            "datePublished": "2025-07-10"
-        }
-    </script>
-    
     <script type="module" src="script.js"></script>
 </head>
 <body>
