@@ -1885,6 +1885,11 @@ function addTableListeners() {
         }
     });
 
+    document.addEventListener('click', (e) => {
+        if (e.target.closest('#table')) return;
+        closeAllActions();
+    });
+
     function closeAllActions(except) {
         table.querySelectorAll('.actions-visible').forEach(element => {
                 if (element === except) return;
