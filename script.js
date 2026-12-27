@@ -1938,22 +1938,22 @@ function addTableListeners() {
         }
     }
     function editRow(target) {
-        const id = target.id;
         const data = target.dataset;
 
+        let semester = data.semester;
         let subject = data.name;
         let index = data.count;
         let index2 = data.innerCount;
         let grade;
 
         if(scene == 'semesters') { //if semester
-            let semester = subjects.semesters.find(element => element.name == id);
-            let index = subjects.semesters.indexOf(semester);
-            editsemesterScene(semester, index);
+            let semesterObj = subjects.semesters.find(element => element.name == semester);
+            let index = subjects.semesters.indexOf(semesterObj);
+            editsemesterScene(semesterObj, index);
             return;
         }
 
-        if(!index) { //if no index: subject instead of 
+        if(!index) { //if no index: subject instead of grade
             let dir = subjects.semesters.find(semester => semester.name === activeSemester).grades;
             let subjectObj = dir.find(element => element.name === subject);
             let index = dir.indexOf(subjectObj);
@@ -1971,9 +1971,9 @@ function addTableListeners() {
         editScene(grade, `["${subject}", ${index}${index2 ? `, ${index2}` : ``}]`);
     }
     async function deleteRow(target) {
-        const id = target.id;
         const data = target.dataset;
 
+        let semester = data.semester;
         let subject = data.name;
         let index = data.count;
         let index2 = data.innerCount;
@@ -1982,8 +1982,8 @@ function addTableListeners() {
 
         if(scene == 'semesters') { //if semester
             dir = subjects.semesters;
-            const semester = subjects.semesters.find(semester => semester.name == id);
-            subjectsIndex = subjects.semesters.indexOf(semester);
+            const semesterObj = subjects.semesters.find(element => element.name == semester);
+            subjectsIndex = subjects.semesters.indexOf(semesterObj);
         }
         else {
             dir = subjects.semesters.find(element => element.name === activeSemester).grades;
