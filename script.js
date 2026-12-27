@@ -1576,6 +1576,8 @@ function init() {
 
         addTableListeners();
 
+        addContentListeners();
+
         document.addEventListener('keyup', function(event) {
             switch (event.key) {
                 case 'Enter':
@@ -2006,6 +2008,120 @@ function addTableListeners() {
             return;
         }
         loadSubjects();
+    }
+}
+
+function addContentListeners() {
+    const content = document.getElementById('content');
+
+    let startX = 0;
+    let startY = 0;
+    let currentX = 0;
+    let isSwiping = false;
+    let edgeSwipeActive = false;
+
+    const edgeWidth = 24;
+    
+    let maxSwipe = 0;
+    let threshold = 0;
+
+    function updateSwipeWidth() {
+        maxSwipe = content.getBoundingClientRect().width;
+        threshold = maxSwipe / 3;
+
+        return maxSwipe > 0;
+    }
+
+    // Declare routes between scene states
+    const swipeRoutes = {
+        "main": "semesters",
+    }
+
+    content.style.touchAction = 'pan-y';
+
+    content.addEventListener('pointerdown', e => {
+        if (e.pointerType === 'touch' && !e.isPrimary) return;
+        if (e.clientX > edgeWidth) return;
+
+        if (!Object.hasOwn(swipeRoutes, scene)) return;
+        if (!updateSwipeWidth()) return;
+
+        startX = e.clientX;
+        startY = e.clientY;
+        currentX = 0;
+        isSwiping = false;
+        edgeSwipeActive = true;
+
+        content.setPointerCapture(e.pointerId);
+        setContentTransition(false);
+    });
+
+    content.addEventListener('pointermove', e => {
+        if (!edgeSwipeActive) return;
+
+        const diffX = e.clientX - startX;
+        const diffY = e.clientY - startY;
+
+        if (!isSwiping) {
+            if (Math.abs(diffY) > Math.abs(diffX)) {
+                edgeSwipeActive = false;
+                return;
+            }
+
+            if (diffX < 5) return;
+
+            isSwiping = true;
+        }
+
+        e.preventDefault();
+
+        currentX = Math.max(0, Math.min(maxSwipe, diffX));
+        moveContent(currentX);
+    });
+
+    content.addEventListener('pointerup', () => {
+        if (!edgeSwipeActive) return;
+
+        if (isSwiping && currentX >= threshold) {
+            moveContent(maxSwipe);
+
+            requestAnimationFrame(() => {
+                switchScene(swipeRoutes[scene]);
+
+                setContentTransition(false);
+                moveContent(-maxSwipe);
+
+                requestAnimationFrame(() => {
+                    setContentTransition(true);
+                    moveContent(0);
+                });
+            });
+        } else {
+            setContentTransition(true);
+            moveContent(0);
+        }
+
+        edgeSwipeActive = false;
+        isSwiping = false;
+    });
+
+    content.addEventListener('pointercancel', () => {
+        if (!edgeSwipeActive) return;
+
+        setContentTransition(true);
+        moveContent(0);
+
+        edgeSwipeActive = false;
+        isSwiping = false;
+    });
+
+    function moveContent(x) {
+        content.style.transform = `translateX(${x}px)`;
+    }
+    function setContentTransition(enabled) {
+        const value = enabled ? 'transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1)' : 'none';
+
+        content.style.transition = value;
     }
 }
 
